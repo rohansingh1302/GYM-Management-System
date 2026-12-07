@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Home — Gym Management System",
+  "description": "Gym management portal with member and trainer booking, Supabase database persistence, attendance tracking, and admin-only roster controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
